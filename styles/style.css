@@ -15,8 +15,32 @@
 
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Oswald', sans-serif;
   background-color: var(--GrisOscuro);
+}
+
+.hero{
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    min-height: 80vh;
+
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.hero-content{
+    max-width: 500px;
+    button{
+        background-color: var(--NaranjaVibrante);
+        font-family: 'Oswald', sans-serif;
+        color: var(--Blanco);
+        padding: 1px;
+        width: 160px;
+        display: inline-block
+    }
+
 }
 
 header{   
