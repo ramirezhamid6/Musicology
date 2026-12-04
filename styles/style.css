@@ -12,8 +12,20 @@
     --Blanco: #ffffff;
     --GrisClaro: #e0e0e0;
 }
+
+
 body {
   font-family: 'Poppins', sans-serif;
+  background-color: var(--GrisOscuro);
+}
+
+header{   
+    color: var(--GrisOscuro);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
 }
 
 h1 {
