@@ -19,29 +19,60 @@ body {
   background-color: var(--GrisOscuro);
 }
 
-.hero{
+
+/*SECCION 1*/
+.hero {
     background-image: url(../assets/images/background.png);
     background-size: cover;
     background-position: center;
     height: 600px;
     min-height: 80vh;
 
+    display: flex;
     flex-direction: column;
     justify-content: flex-end;
+    align-items: flex-start;
+
+    padding: 0 50px 50px;
 }
 
 .hero-content{
     max-width: 500px;
-    button{
-        background-color: var(--NaranjaVibrante);
-        font-family: 'Oswald', sans-serif;
-        color: var(--Blanco);
-        padding: 1px;
-        width: 160px;
-        display: inline-block
-    }
-
+    justify-content: flex-end;
+    align-items: flex-start;
 }
+
+.hero-content h1{
+    color: var(--Blanco);
+    font-size: 68px;
+    font-family: 'Roboto Condensed', sans-serif;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.hero-content p{
+    color: var(--Blanco);
+    font-size: 18px;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.hero-content button{
+    background-color: var(--NaranjaVibrante);
+    font-family: 'Oswald', sans-serif;
+    color: var(--Blanco);
+    padding: 12px 30px;
+    width: 190px;
+    display: inline-block;
+    border: none;
+    margin-top: 20px;
+
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+
+
 
 header{   
     color: var(--GrisOscuro);
@@ -52,6 +83,72 @@ header{
     width: 100%;
 }
 
-h1 {
-  font-family: 'Roboto Condensed', sans-serif;
+
+
+/*SECCION 2*/
+.dance-tour{
+    background-color: var(--NaranjaVibrante);
+    color: var(--Blanco);
+    padding: 60px 20px;
+
+    h2{
+         max-width: 500;
+         padding: 15;
+         margin: 0;
+         text-align: center;
+         font-size: 45px;
+         font-family: 'Oswald', sans-serif;
+         
+        
+
+    }
+    
+    p{
+        font-family: 'Oswald', sans-serif;
+         max-width: 430px;
+         margin: 0 auto;
+         text-align: center;
+         font-size: 20px;
+         
+    }
+    
+
+}
+
+.cards-container{
+        
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+
+}.tour-card-AMERICA{
+ h3{
+    display: flex;
+    justify-content: center;
+ }
+    background-color: var(--GrisOscuro);
+}
+.tour-card-ASIA{
+    h3{
+    display: flex;
+    justify-content: center;
+ }
+
+    background-color: var(--GrisOscuro);
+}
+.tour-card-AUSTRALIA{
+    h3{
+    display: flex;
+    justify-content: center;
+ }
+
+    background-color: var(--GrisOscuro);
+}
+
+/*SECCION 3*/
+.pricing{
+    background-color: var(--GrisOscuro);
+    padding: 60px 20px;
+
 }
