@@ -126,7 +126,40 @@ header{
     gap: 30px;
     margin-top: 40px;
 
-}.tour-card-AMERICA{
+}
+.tour-card img {
+    width: 100%;
+
+    display: block;
+}
+
+
+.card-info {
+    background-color: var(--grisoscuro);
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+
+.card-info h3 {
+    font-family: 'Oswald', sans-serif;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+
+.card-info p {
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+.tour-card-AMERICA{
  h3{
     display: flex;
     justify-content: center;
@@ -153,93 +186,107 @@ header{
 
 
 /*SECCION 3*/
-.pricing{
+.pricing {
     background-color: var(--GrisOscuro);
-    padding: 60px 20px;
-    
-    h2{
+    padding: 75px 40px 85px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 45px;
+    row-gap: 0;
+}
+
+.pricing > h2 {
+    width: 100%;
+    text-align: center;
+    color: var(--Blanco);
+    font-family: 'Oswald', sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.pricing .prfoPricing {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 calc(50% - 280px) 50px;
+    text-align: center;
+    color: var(--GrisClaro);
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.pricing-card-BASIC,
+.pricing-card-PROFESSIONAL,
+.pricing-card-ULTIMATE {
+    background-color: var(--NaranjaVibrante);
+    width: 300px;
+    padding: 42px 24px 24px;
+    border-radius: 6px;
     color: var(--Blanco);
     display: flex;
-    justify-content: center;
-    margin: auto;
-    text-transform: uppercase;
-    }
-    .prfoPricing{
-        color: var(--Blanco);
-    display: flex;
-    justify-content: center;
-    margin: 0 auto;
-    font-size: 20px;
-    max-width: 430px;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    }
-
-}
-.pricing-card{
-    
-gap: 30px;
-
-   
 }
 
-.pricing-card-BASIC{
+.pricing-card-BASIC img,
+.pricing-card-PROFESSIONAL img,
+.pricing-card-ULTIMATE img {
+    width: 82px;
+    height: auto;
+    margin-bottom: 28px;
+}
 
-       background-color: var(--NaranjaVibrante);
-        display: flex; 
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        padding: auto;
-        border-radius: 6px;
-        color: var(--Blanco);
-        max-width: 250px;
-        
+.pricing-card-BASIC h3,
+.pricing-card-PROFESSIONAL h3,
+.pricing-card-ULTIMATE h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+    color: var(--Blanco);
+}
 
-    }
+.pricing-card-BASIC p,
+.pricing-card-PROFESSIONAL p,
+.pricing-card-ULTIMATE p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--Blanco);
+    margin-bottom: 24px;
+}
 
- .pricing-card-PROFESSIONAL{
+.pricing-card-BASIC button,
+.pricing-card-PROFESSIONAL button,
+.pricing-card-ULTIMATE button {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--GrisOscuro);
+    color: var(--Blanco);
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    text-align: center;
 
-        background-color: var(--NaranjaVibrante);
-        display: flex; 
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        padding: auto;
-        border-radius: 6px;
-        color: var(--Blanco);
-        max-width: 250px;
-        
+    opacity: 0.85;
+    cursor: pointer;
+}
 
-    }
-
- .pricing-card-ULTIMATE{
-
-       background-color: var(--NaranjaVibrante);
-        display: flex; 
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        padding: auto;
-        border-radius: 6px;
-        color: var(--Blanco);
-        max-width: 250px;
-
-    }
-    button{
-        display: flex;
-        width: 100%;
-        text-align: center;
-        cursor: pointer;
-        padding: 0;
-        border-radius: 2px;
-        background-color: var(--GrisOscuro);
-        color: var(--Blanco);
-        opacity: 0.85;
-    }
-
-    footer{
-        background-color: var(--NaranjaVibrante);
-        text-align: center;
-        padding: 20px;
-        color: var(--Blanco);
-    }
+/* FOOTER */
+footer {
+    background-color: var(--NaranjaVibrante);
+    text-align: center;
+    padding: 18px 20px;
+    color: var(--Blanco);
+    font-size: 13px;
+}
